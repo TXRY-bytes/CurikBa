@@ -63,5 +63,5 @@ npm run dev
 ### Team Members & Information
 - Nama Ketua : Ida Bagus Gede Raditya Pradnyan Putra Kameten - [Peran: Frontend / AI Integration / Kurikulum / Web Architech]
 - Nama Anggota 1 : Putu Arya Dananjaya -
-[Peran: Desainer / Asset & Content Creator ]
+[Peran: Desainer Frontend animation/ Asset & Content Creator ]
 ### Kategori Lomba: SMA/SMK
